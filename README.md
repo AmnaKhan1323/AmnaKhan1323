@@ -1,17 +1,8 @@
 <div align="center">
 
-# Hi, I'm Amna Khan 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=210&section=header&text=Amna%20Khan&fontSize=64&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Software%20Engineer%20%40%20NCR%20Atleos&descAlignY=56&descSize=20" width="100%"/>
 
-### Full-Stack Software Engineer @ NCR Atleos
-**React · Next.js · TypeScript · Node.js · Python · FastAPI**
-*Building scalable web systems & AI-powered platforms*
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white)](https://amnakhan1323.github.io/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amna%20Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amna-khan-38843b204)
-[![Email](https://img.shields.io/badge/Email-amnakhan1323690%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amnakhan1323690@gmail.com)
-[![GitHub followers](https://img.shields.io/github/followers/AmnaKhan1323?style=for-the-badge&logo=github&label=Followers)](https://github.com/AmnaKhan1323)
-
-📍 Gurgaon, India · 💼 3 years of experience · 🔭 Open to Frontend / Full-Stack / SDE-2 roles (Remote · Delhi NCR)
+<a href="https://amnakhan1323.github.io/Portfolio/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Node.js;Building+AI-powered+platforms+with+RAG+%26+LLMs;Real-time+systems+%E2%80%94+Kafka+%C2%B7+Redis+%C2%B7+WebSockets;Shipping+live+products%2C+building+in+public" alt="Typing SVG"/></a>
 
 </div>
 
@@ -41,6 +32,11 @@
 ---
 
 ## 🧰 Tech Stack
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,nodejs,express,py,fastapi,postgres,redis,kafka,docker,git,githubactions&perline=8" alt="Skill icons"/>
+</div>
+
 
 **Frontend**
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -76,6 +72,12 @@
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=AmnaKhan1323&theme=radical&hide_border=true)
 
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=AmnaKhan1323&theme=radical&no-frame=true&row=1&column=6&margin-w=8)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AmnaKhan1323&theme=react-dark&hide_border=true&area=true)
+
+
+
 </div>
 
 ---
@@ -88,3 +90,5 @@
 *Actively open to Software Engineer opportunities — building in public, shipping live products.*
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%"/>
