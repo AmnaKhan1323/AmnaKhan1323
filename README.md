@@ -72,9 +72,7 @@
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=AmnaKhan1323&theme=radical&hide_border=true)
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=AmnaKhan1323&theme=radical&no-frame=true&row=1&column=6&margin-w=8)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AmnaKhan1323&theme=react-dark&hide_border=true&area=true)
+![Contribution Chart](https://ghchart.rshah.org/8A2BE2/AmnaKhan1323)
 
 
 
