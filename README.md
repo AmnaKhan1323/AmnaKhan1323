@@ -14,7 +14,7 @@
 
 ## 🚀 About Me
 
-- 💼 Software Engineer with **2+ years** shipping production web systems used across **35+ countries** at NCR Atleos (Fortune 500 fintech)
+- 💼 Software Engineer with **3 years** shipping production web systems used across **35+ countries** at NCR Atleos (Fortune 500 fintech)
 - 🛠️ Specialize in **React, Next.js, TypeScript** for high-performance frontends and **Node.js/FastAPI** for scalable backends
 - ⚡ Hands-on with distributed, event-driven systems: **Kafka, Redis, WebSockets**
 - 🤖 Building AI-powered platforms with **RAG pipelines, LLM integration, vector search**
@@ -46,18 +46,27 @@
 
 ### 🛡️ [Sentinel](https://github.com/AmnaKhan1323/sentinel) — Distributed Infrastructure Monitor
 Distributed cloud monitoring platform tracking **26 microservices** with real-time health checks, p50/p95/p99 latency dashboards, anomaly detection, and automated alerting — processing **12.4k req/s** via Kafka event streaming.
+**Live demo:** https://sentinel-nine-blue-75.vercel.app
 `Node.js` `TypeScript` `Next.js` `Kafka` `TimescaleDB` `Redis`
 
 ### 🧠 [NexusAI](https://github.com/AmnaKhan1323/nexusai) — Document Intelligence Platform (RAG)
 Enterprise-grade AI platform with Retrieval-Augmented Generation enabling natural-language Q&A over documents with citation-backed answers — **94% accuracy**, runs entirely on a free/local LLM stack.
+**Live demo:** https://nexusai-seven-peach.vercel.app
 `FastAPI` `Python` `Next.js` `Ollama` `ChromaDB` `PostgreSQL`
 
-### 📚 [CodeRise](https://coderise-ten-lake.vercel.app) - Full-Stack Interview Prep Platform
+### 🔄 [SyncBoard](https://github.com/AmnaKhan1323/syncboard) — Real-Time Collaborative Workspace
+Real-time collaborative workspace with Kanban boards, live cursors, and team chat — built with Next.js, WebSockets, and Redis pub/sub.
+**Live demo:** https://syncboard-ten-phi.vercel.app
+`Next.js` `TypeScript` `WebSockets` `Redis` `PostgreSQL`
+
+### 📚 [Code with Amna](https://codewithamna.vercel.app) — Full-Stack Interview Prep Platform
 Free, all-in-one DSA interview-prep platform with **280+ curated problems** across 4 languages, sandboxed live code execution (JS/Python/Java/C++), timed contests with live leaderboards, and an AI-powered tutoring assistant - built solo, end-to-end.
+**Live demo:** https://codewithamna.vercel.app
 `Next.js 15` `TypeScript` `Prisma` `PostgreSQL` `Redis` `OpenAI API` `Judge0`
 
-### 🌐 [3D Developer Portfolio](https://github.com/AmnaKhan1323/portfolio) — Interactive Portfolio
+### 🌐 [3D Developer Portfolio](https://amnakhan1323.github.io/Portfolio/) — Interactive Portfolio
 Fully responsive, interactive 3D portfolio built with React 18, Three.js/React Three Fiber, and Framer Motion.
+**Live:** https://amnakhan1323.github.io/Portfolio/
 `React` `Three.js` `TypeScript` `Tailwind CSS` `Vite`
 
 ---
