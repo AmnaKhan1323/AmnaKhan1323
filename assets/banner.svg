@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#0f0c29"/><stop offset="50%" stop-color="#302b63"/><stop offset="100%" stop-color="#24243e"/>
+<animate attributeName="x1" values="0;1;0" dur="8s" repeatCount="indefinite"/>
+<animate attributeName="x2" values="1;0;1" dur="8s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#38bdf8"/><stop offset="50%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#f472b6"/>
+<animate attributeName="x1" values="0;1;0" dur="4s" repeatCount="indefinite"/>
+</linearGradient>
+<style>
+.title{font:800 64px 'Segoe UI',Arial,sans-serif;fill:url(#txt)}
+.sub{font:600 24px 'Segoe UI',Arial,sans-serif;fill:#e2e8f0}
+.tag{font:500 17px 'Segoe UI',Arial,sans-serif;fill:#94a3b8}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:.8}}
+.orb{animation:float 5s ease-in-out infinite}
+.orb2{animation:float 7s ease-in-out infinite reverse}
+.glow{animation:pulse 3s ease-in-out infinite}
+</style>
+</defs>
+<rect width="1000" height="260" rx="24" fill="url(#bg)"/>
+<circle class="orb glow" cx="120" cy="60" r="46" fill="#38bdf8" opacity=".35"/>
+<circle class="orb2 glow" cx="890" cy="70" r="58" fill="#a78bfa" opacity=".35"/>
+<circle class="orb" cx="820" cy="200" r="30" fill="#f472b6" opacity=".4"/>
+<circle class="orb2" cx="180" cy="210" r="24" fill="#34d399" opacity=".4"/>
+<text class="title" x="500" y="105" text-anchor="middle">AMNA KHAN</text>
+<text class="sub" x="500" y="150" text-anchor="middle">Full-Stack Software Engineer @ NCR Atleos</text>
+<text class="tag" x="500" y="190" text-anchor="middle">React · Next.js · TypeScript · Node.js · Python · FastAPI · AI / RAG</text>
+<text class="tag" x="500" y="222" text-anchor="middle">Gurgaon, India · 3 years · Open to SDE-2 / Full-Stack roles</text>
+</svg>

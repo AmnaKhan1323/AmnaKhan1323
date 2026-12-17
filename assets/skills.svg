@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="304" viewBox="0 0 1000 304">
+<rect width="1000" height="304" rx="20" fill="#0f172a"/>
+<text x="24" y="34" font-family="Segoe UI,Arial" font-size="17" font-weight="600" fill="#e2e8f0">React / Next.js</text>
+<rect x="300" y="18" width="560" height="18" rx="9" fill="#1e293b"/>
+<rect x="300" y="18" height="18" rx="9" fill="#38bdf8"><animate attributeName="width" from="0" to="532" dur="1.6s" begin="0.0s" fill="freeze"/></rect>
+<text x="876" y="34" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#38bdf8">95%</text>
+<text x="24" y="78" font-family="Segoe UI,Arial" font-size="17" font-weight="600" fill="#e2e8f0">TypeScript</text>
+<rect x="300" y="62" width="560" height="18" rx="9" fill="#1e293b"/>
+<rect x="300" y="62" height="18" rx="9" fill="#3178c6"><animate attributeName="width" from="0" to="515" dur="1.6s" begin="0.2s" fill="freeze"/></rect>
+<text x="876" y="78" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#3178c6">92%</text>
+<text x="24" y="122" font-family="Segoe UI,Arial" font-size="17" font-weight="600" fill="#e2e8f0">Node.js / Express</text>
+<rect x="300" y="106" width="560" height="18" rx="9" fill="#1e293b"/>
+<rect x="300" y="106" height="18" rx="9" fill="#34d399"><animate attributeName="width" from="0" to="504" dur="1.6s" begin="0.4s" fill="freeze"/></rect>
+<text x="876" y="122" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#34d399">90%</text>
+<text x="24" y="166" font-family="Segoe UI,Arial" font-size="17" font-weight="600" fill="#e2e8f0">Python / FastAPI</text>
+<rect x="300" y="150" width="560" height="18" rx="9" fill="#1e293b"/>
+<rect x="300" y="150" height="18" rx="9" fill="#facc15"><animate attributeName="width" from="0" to="492" dur="1.6s" begin="0.6000000000000001s" fill="freeze"/></rect>
+<text x="876" y="166" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#facc15">88%</text>
+<text x="24" y="210" font-family="Segoe UI,Arial" font-size="17" font-weight="600" fill="#e2e8f0">PostgreSQL / Redis / Kafka</text>
+<rect x="300" y="194" width="560" height="18" rx="9" fill="#1e293b"/>
+<rect x="300" y="194" height="18" rx="9" fill="#a78bfa"><animate attributeName="width" from="0" to="476" dur="1.6s" begin="0.8s" fill="freeze"/></rect>
+<text x="876" y="210" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#a78bfa">85%</text>
+<text x="24" y="254" font-family="Segoe UI,Arial" font-size="17" font-weight="600" fill="#e2e8f0">AI · RAG / LLM</text>
+<rect x="300" y="238" width="560" height="18" rx="9" fill="#1e293b"/>
+<rect x="300" y="238" height="18" rx="9" fill="#f472b6"><animate attributeName="width" from="0" to="481" dur="1.6s" begin="1.0s" fill="freeze"/></rect>
+<text x="876" y="254" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#f472b6">86%</text>
+</svg>
