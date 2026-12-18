@@ -17,7 +17,7 @@
 - 💼 Software Engineer with **3 years** shipping production web systems used across **35+ countries** at **NCR Atleos** (Fortune 500 fintech)
 - 🛠️ Specialize in **React, Next.js, TypeScript** for high-performance frontends and **Node.js / FastAPI** for scalable backends
 - ⚡ Distributed, event-driven systems: **Kafka, Redis, WebSockets, PostgreSQL**
-- 🤖 AI-powered platforms: **RAG pipelines, LLM integration, vector search**
+- 🤖 AI-powered platforms: **AI Agents, RAG pipelines, LLM integration, vector search**
 - 📚 Strong **Data Structures, Algorithms, and System Design**
 - 🔭 Open to **Frontend / Full-Stack / SDE-2** roles — Remote · Delhi NCR · 📍 Gurgaon, India
 
@@ -34,14 +34,14 @@
 <img src="./assets/stack.svg" width="100%" alt="Tech Stack"/>
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,nodejs,express,py,fastapi,postgres,redis,kafka,docker,git,githubactions&perline=8" alt="Skill icons"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,nodejs,express,py,fastapi,postgres,redis,kafka,docker,kubernetes,git,githubactions&perline=9" alt="Skill icons"/>
 
 <img src="./assets/skills.svg" width="100%" alt="Animated skill bars"/>
 </div>
 
 **Frontend:** React · Next.js · TypeScript · JavaScript · Tailwind CSS · Redux Toolkit · Material UI
-**Backend & AI:** Node.js · Express · Python · FastAPI · REST APIs · Socket.io · JWT/OAuth · RAG/LLM · Vector Search
-**Data & DevOps:** PostgreSQL · MySQL · Redis · Kafka · Prisma · Docker · GitHub Actions CI/CD · Cypress
+**Backend & AI:** Node.js · Express · Python · FastAPI · REST APIs · Socket.io · JWT/OAuth · AI Agents · RAG/LLM · Vector Search
+**Data & DevOps:** PostgreSQL · MySQL · Redis · Kafka · Prisma · Docker · Kubernetes · GitHub Actions CI/CD · Cypress
 
 <img src="./assets/stats.svg" width="100%" alt="GitHub Stats"/>
 
