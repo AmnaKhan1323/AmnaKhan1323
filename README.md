@@ -25,6 +25,7 @@
 
 | Project | What it does | Live demo |
 |---|---|---|
+| 🎯 **[AI Interview OS](https://github.com/AmnaKhan1323/ai-interview-os)** | Free AI interview coach — resume+JD match, mock interview with voice + scoring, coding runner, system-design builder, RAG search | **[▶ Open live](https://ai-interview-os-amna.vercel.app)** |
 | 🧠 **[NexusAI](https://github.com/AmnaKhan1323/nexusai)** | AI document Q&A with RAG — citation-backed answers over your documents | **[▶ Open live](https://nexusai-seven-peach.vercel.app)** |
 | 🔄 **[SyncBoard](https://github.com/AmnaKhan1323/syncboard)** | Real-time collaborative workspace — Kanban, live cursors, team chat | **[▶ Open live](https://syncboard-ten-phi.vercel.app)** |
 | 🛡️ **[Sentinel](https://github.com/AmnaKhan1323/sentinel)** | Distributed infrastructure monitor — health checks, latency dashboards, anomaly detection | **[▶ Open live](https://sentinel-nine-blue-75.vercel.app)** |
