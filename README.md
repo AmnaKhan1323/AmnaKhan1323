@@ -32,6 +32,16 @@
 | 📚 **Code with Amna** | DSA interview-prep platform — 280+ problems, live code execution, contests, AI tutor | **[▶ Open live](https://codewithamna.vercel.app)** |
 | 🌐 **[3D Portfolio](https://github.com/AmnaKhan1323/Portfolio)** | Interactive 3D portfolio — React Three Fiber + Framer Motion | **[▶ Open live](https://amnakhan1323.github.io/Portfolio/)** |
 
+## 🌱 Open Source Contributions
+
+Contributing fixes and improvements to projects I use and learn from. These pull requests are currently **open / under review**:
+
+- [Supabase #55829](https://github.com/supabase/supabase/pull/55829) — corrected the PostgreSQL root CA path in the SSL guide
+- [Next.js #103850](https://github.com/vercel/next.js/pull/103850) — corrected ISR on-demand revalidation terminology and links
+- [httpx #3989](https://github.com/encode/httpx/pull/3989) — improved Clients guide wording, including upload progress terminology
+- [tRPC #8381](https://github.com/trpc/trpc/pull/8381) — fixed a dead CONTRIBUTING link and completed the packages list
+- [Testing Library #1425](https://github.com/testing-library/dom-testing-library/pull/1425) — added PointerEvent property support for click events, with tests
+
 <img src="./assets/stack.svg" width="100%" alt="Tech Stack"/>
 
 <div align="center">
